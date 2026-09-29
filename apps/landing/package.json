@@ -3,7 +3,8 @@
 	"type": "module",
 	"scripts": {
 		"dev": "athsra run modfolio-axiom -- astro dev",
-		"build": "astro build",
+		"build": "astro build && bun scripts/early-hints.ts",
+		"fonts": "modfolio-fonts webfont public B --repo modfolio-axiom --extra Gambetta --hash --site dist/client --module src/fonts-href.ts --headers public/_headers --manifest .fonts/manifest.json --no-stable-css",
 		"preview": "athsra run modfolio-axiom -- astro preview",
 		"deploy": "astro build && athsra run modfolio-connect -- wrangler deploy",
 		"check": "biome check src/",
@@ -14,7 +15,7 @@
 	},
 	"dependencies": {
 		"@astrojs/cloudflare": "^14.3.0",
-		"@modfolio/connect-sdk": "^10.13.0",
+		"@modfolio/connect-sdk": "^10.15.0",
 		"astro": "^7.3.1"
 	},
 	"devDependencies": {

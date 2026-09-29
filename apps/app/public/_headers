@@ -1,0 +1,12 @@
+# Qwik 빌드 산출물은 내용 해시 이름이다(q-*.js · */bundle-graph.json · *-style.css) — 재방문마다
+# 재검증하지 않도록 immutable. 해시가 아닌 파일(q-manifest.json · 404.html · favicon)은 규칙 없음.
+/build/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# >>> @modfolio/fonts — 생성물. 이 두 표지 사이는 손으로 고치지 않는다.
+# /fonts/* 의 19개 파일이 전부 내용 해시 이름이다 → immutable 이 정직하다.
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+# <<< @modfolio/fonts

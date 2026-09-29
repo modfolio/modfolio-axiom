@@ -4,6 +4,7 @@
 	"scripts": {
 		"dev": "vite --mode ssr",
 		"build": "qwik build",
+		"fonts": "modfolio-fonts webfont public B --repo modfolio-axiom --extra Gambetta --hash --module src/fonts-href.ts --headers public/_headers --manifest .fonts/manifest.json --no-stable-css",
 		"build.client": "vite build",
 		"build.server": "vite build -c adapters/cloudflare-pages/vite.config.ts",
 		"preview": "athsra run modfolio-axiom -- vite preview",
@@ -16,7 +17,7 @@
 	"dependencies": {
 		"@builder.io/qwik": "^1.20.0",
 		"@builder.io/qwik-city": "^1.20.0",
-		"@modfolio/connect-sdk": "^10.13.0"
+		"@modfolio/connect-sdk": "^10.15.0"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.5.12",

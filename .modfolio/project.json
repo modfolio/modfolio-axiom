@@ -8,7 +8,11 @@
 		"full": "gate:full",
 		"release": "gate:release"
 	},
-	"providers": ["claude", "codex", "gemini"],
+	"providers": [
+		"claude",
+		"codex",
+		"gemini"
+	],
 	"providerAdapters": {
 		"claude": "claude",
 		"codex": "codex",
@@ -18,7 +22,7 @@
 		"owner": "modfolio-ecosystem",
 		"policy": ".modfolio/ai-routing.json",
 		"canonicalPolicy": "config/ai-routing.json",
-		"digest": "7f43d966817eda5f59899f7a5d286cb83aee3d44d0c9b586d9ad5eefdb65c3d5",
+		"digest": "0cddfcfdc730b36b3d8d7347322549b55017d6c9d9b313817baefffaa2be0eb0",
 		"digestEncoding": "sha256-json-stringify",
 		"enforcedByManagedExecutor": false
 	},
@@ -40,5 +44,25 @@
 		"writer": "task-workspace",
 		"integration": "repository"
 	},
-	"enrollment": "configured"
+	"enrollment": "configured",
+	"review": {
+		"generatedOutputs": [
+			{
+				"prefix": "apps/landing/public/fonts/",
+				"check": "@modfolio/fonts 생성물 — `bun run fonts`(그 앱 폴더 · 소스 폰트가 있는 오너 기계)를 다시 돌려 git diff 가 0 이어야 하고, `bunx modfolio-fonts headers public --require-immutable --stable-css none` 이 exit 0 이어야 한다"
+			},
+			{
+				"prefix": "apps/landing/.fonts/",
+				"check": "@modfolio/fonts 생성물 — `bun run fonts`(그 앱 폴더 · 소스 폰트가 있는 오너 기계)를 다시 돌려 git diff 가 0 이어야 하고, `bunx modfolio-fonts headers public --require-immutable --stable-css none` 이 exit 0 이어야 한다"
+			},
+			{
+				"prefix": "apps/app/public/fonts/",
+				"check": "@modfolio/fonts 생성물 — `bun run fonts`(그 앱 폴더 · 소스 폰트가 있는 오너 기계)를 다시 돌려 git diff 가 0 이어야 하고, `bunx modfolio-fonts headers public --require-immutable --stable-css none` 이 exit 0 이어야 한다"
+			},
+			{
+				"prefix": "apps/app/.fonts/",
+				"check": "@modfolio/fonts 생성물 — `bun run fonts`(그 앱 폴더 · 소스 폰트가 있는 오너 기계)를 다시 돌려 git diff 가 0 이어야 하고, `bunx modfolio-fonts headers public --require-immutable --stable-css none` 이 exit 0 이어야 한다"
+			}
+		]
+	}
 }

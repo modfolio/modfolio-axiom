@@ -6,7 +6,7 @@
 		"build": "astro build && bun scripts/early-hints.ts",
 		"fonts": "modfolio-fonts webfont public B --repo modfolio-axiom --extra Gambetta --hash --site dist/client --module src/fonts-href.ts --headers public/_headers --manifest .fonts/manifest.json --no-stable-css",
 		"preview": "athsra run modfolio-axiom -- astro preview",
-		"deploy": "astro build && athsra run modfolio-connect -- wrangler deploy",
+		"deploy": "bun run build && athsra run modfolio-connect -- wrangler deploy",
 		"check": "biome check src/",
 		"typecheck": "tsc --noEmit",
 		"typecheck:astro": "astro check",

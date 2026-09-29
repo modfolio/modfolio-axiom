@@ -37,6 +37,8 @@
 			"!**/.astro",
 			"!**/.wrangler",
 			"!**/worker-configuration.d.ts",
+			// @modfolio/fonts generator output (`bun run fonts` rewrites it on every run, unformatted)
+			"!**/src/fonts-href.ts",
 			"!.claude/app-registry.json",
 			"!.claude/payment-approval.json",
 			"!**/migrations"
